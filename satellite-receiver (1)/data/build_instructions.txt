@@ -1,0 +1,18 @@
+# 卫星导航接收机解析软件 - 编译说明
+
+## 快速开始
+
+### 1. 环境准备
+确保系统已安装：
+- Qt 5.15+ (推荐Qt 5.15.2)
+- CMake 3.16+
+- C++17兼容编译器
+
+### 2. 编译步骤
+
+#### Linux/macOS:
+```bash
+mkdir build && cd build
+cmake ..
+make -j4
+./satellite_receiver

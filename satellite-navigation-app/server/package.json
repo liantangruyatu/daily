@@ -1,0 +1,16 @@
+{
+  "name": "nmea-parser-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "NMEA协议解析服务器",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "node --watch api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1"
+  }
+}
