@@ -235,7 +235,7 @@ export default function AIStatusPage() {
                   {/* API Key 状态 */}
                   <div className="flex items-center justify-between">
                     <span className="font-medium text-gray-700">API Key</span>
-                    <span className="text-gray-600 font-mono text-sm">sk-Jo7v...n2qPWBg</span>
+                    <span className="text-gray-600 font-mono text-sm">sk-***（已隐藏）</span>
                   </div>
 
                   {/* 错误信息 */}
