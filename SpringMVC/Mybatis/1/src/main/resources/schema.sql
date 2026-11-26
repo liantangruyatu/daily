@@ -1,0 +1,24 @@
+-- Create tables with personalized names (2313040137)
+CREATE TABLE profile_2313040137 (
+  id BIGINT PRIMARY KEY,
+  bio VARCHAR(255)
+);
+
+CREATE TABLE user_2313040137 (
+  id BIGINT PRIMARY KEY,
+  name VARCHAR(100),
+  profile_id BIGINT,
+  CONSTRAINT fk_profile_2313040137 FOREIGN KEY (profile_id) REFERENCES profile_2313040137(id)
+);
+
+CREATE TABLE department_2313040137 (
+  id BIGINT PRIMARY KEY,
+  name VARCHAR(100)
+);
+
+CREATE TABLE employee_2313040137 (
+  id BIGINT PRIMARY KEY,
+  name VARCHAR(100),
+  dept_id BIGINT,
+  CONSTRAINT fk_dept_2313040137 FOREIGN KEY (dept_id) REFERENCES department_2313040137(id)
+);

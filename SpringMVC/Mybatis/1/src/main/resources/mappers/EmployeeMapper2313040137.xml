@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example._2313040137.mapper.EmployeeMapper2313040137">
+
+  <resultMap id="EmployeeResult" type="com.example._2313040137.entity.Employee2313040137">
+    <id property="id" column="id" />
+    <result property="name" column="name" />
+    <result property="deptId" column="dept_id" />
+  </resultMap>
+
+  <select id="selectByDeptId" resultMap="EmployeeResult" parameterType="long">
+    SELECT id, name, dept_id FROM employee_2313040137 WHERE dept_id = #{deptId}
+  </select>
+
+</mapper>

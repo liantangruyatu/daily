@@ -1,6 +1,6 @@
 // DMX API 配置 - 修正为正确的 .cn 域名
 const DMXAPI_BASE_URL = "https://www.dmxapi.cn/v1"
-const DMXAPI_KEY = "sk-Jo7vPZCqX3CZfpiPA71oS0ORqXWLsFnZuHNBLGCYsn2qPWBg"
+const DMXAPI_KEY = "YOUR_API_KEY"
 
 interface HerbComposition {
   id: string

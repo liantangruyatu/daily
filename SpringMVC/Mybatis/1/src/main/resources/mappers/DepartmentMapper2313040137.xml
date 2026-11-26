@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example._2313040137.mapper.DepartmentMapper2313040137">
+
+  <resultMap id="DeptWithEmployees" type="com.example._2313040137.entity.Department2313040137">
+    <id property="id" column="id" />
+    <result property="name" column="name" />
+    <!-- collection uses nested select to fetch employees (one-to-many nested query) -->
+    <collection property="employees" ofType="com.example._2313040137.entity.Employee2313040137"
+                select="com.example._2313040137.mapper.EmployeeMapper2313040137.selectByDeptId"
+                column="id" />
+  </resultMap>
+
+  <select id="selectByIdWithEmployees" resultMap="DeptWithEmployees" parameterType="long">
+    SELECT id, name FROM department_2313040137 WHERE id = #{id}
+  </select>
+
+</mapper>

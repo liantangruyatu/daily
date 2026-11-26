@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example._2313040137.mapper.UserMapper2313040137">
+
+  <resultMap id="UserWithProfile" type="com.example._2313040137.entity.User2313040137">
+    <id property="id" column="u_id" />
+    <result property="name" column="u_name" />
+    <result property="profileId" column="u_profile_id" />
+    <!-- one-to-one nested result: join user and profile and map association -->
+    <association property="profile" javaType="com.example._2313040137.entity.Profile2313040137">
+      <id property="id" column="p_id" />
+      <result property="bio" column="p_bio" />
+    </association>
+  </resultMap>
+
+  <select id="selectByIdWithProfile" resultMap="UserWithProfile" parameterType="long">
+    SELECT u.id AS u_id, u.name AS u_name, u.profile_id AS u_profile_id,
+           p.id AS p_id, p.bio AS p_bio
+    FROM user_2313040137 u
+    LEFT JOIN profile_2313040137 p ON u.profile_id = p.id
+    WHERE u.id = #{id}
+  </select>
+
+</mapper>
